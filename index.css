@@ -1,0 +1,268 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+h1{
+    font-family: 'Tektur', sans-serif;
+}
+.header{
+    background-image: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.3)) ,url(HD-wallpaper-animated-rolex-watch-animated.jpg);
+   background-size: cover;
+   height: 125vh;
+   width: 100%;
+   background-position: center;
+  
+}
+
+.main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.logo img{
+    width: 160px;
+    padding: 15px;
+    padding-top: 25px;
+}
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu a{
+    text-decoration: none;
+    color: rgb(0, 234, 255);
+    padding: 10px;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+.menu a:hover
+{
+    font-size: 25px;
+   border-radius: 30px;
+    background-color: rgb(30, 141, 104);
+    transition: 0.5s;
+    margin: auto;
+}
+.textbox{
+    text-align: center;
+    color: white;
+    margin: 80px;
+}
+.textbox h1{
+    font-size: 40px;
+    padding: 20px;
+    color:lightblue;
+}
+.textbox p{
+    font-size: 15px;
+    color: lightskyblue;
+    font-family: 'PT Serif', serif;
+
+}
+#btn{
+    text-decoration: none;
+    border: 2px solid rgb(11, 0, 167);
+    color: white;
+    display: inline-block;
+    margin: 40px 30px;
+    width: 170px;
+    padding: 5px;
+    background: transparent;
+    font-size: 15px;
+    border-radius: 8px;
+}
+#btn:hover{
+    background-color: rgb(11, 229, 236);
+    border: 3px solid rgb(0, 0, 0);
+    transition: all 0.2s;
+    color: black;
+    
+}
+.head1{
+    text-align: center;
+    margin-top: 50PX;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40PX;
+    color: white;
+   
+
+    
+}
+.para1{
+    text-align: center;
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    margin: 20px;
+    }
+    .row{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    .col{
+        width: 300px;
+      
+        height: 158px;
+        border: 3px solid rgb(0, 247, 255);
+        text-align: center;
+        margin: 35px;
+        border-radius: 8px;
+        font-size: 18px;
+        background-color:  lightskyblue;
+        padding: 7px;
+
+    }
+    .col p{
+        padding: 10px;
+    }
+    .col:hover{
+        transition: 0.5s;
+        box-shadow: rgba(13, 16, 219, 0.35) 0px 54px 55px, rgba(0, 0, 0, 0.16) 0px -12px 30px, rgba(0, 0, 0, 0.16) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.19) 0px -3px 5px;
+        border: 3px solid rgb(11, 22, 172);
+        
+      
+        height: 159px;
+    }
+    /* campus section */
+    body{
+        background-color: rgb(0, 134, 151);
+    }
+    .campus{
+        width: 80%;
+        margin: auto;
+        padding-top: 20px;
+    }
+    .campus h4{
+        font-size: 35px;
+        text-align: center;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        color: azure;
+    }
+    .campus p{
+        font-size: 25px;
+        text-align: center;
+        padding: 20px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: azure;
+    }
+    .rolex{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .campus-col{
+        flex-basis: 29%;
+        margin-bottom: 40px;
+        border-radius: 31px;
+        overflow: hidden;
+        position: relative;
+       
+    }
+    .campus-col{
+        border: 2px solid aqua;
+        
+    }
+    .campus-col img{
+        width: 120%;
+        
+    }
+    .layer{
+        background: transparent;
+        height: 100%;
+        width: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        color: white;
+        
+    }
+    .layer:hover{
+        background-color: rgba(129, 33, 33, 0.5);
+transition: 0.5s;
+    }
+    .layer h3{
+        width: 100%;
+        position: absolute;
+        bottom: 0;
+        left: 35%;
+        opacity: 0.5;
+        text-transform: uppercase;
+    }
+    .layer:hover h3{
+        bottom: 50%;
+        opacity: 1;
+        transition: 1s;
+    }
+    .head2{
+        text-align: center;
+        margin-top: 50PX;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 40PX;
+        color: white;
+       
+    }
+    .para2{
+        text-align: center;
+        font-size: 25px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: white;
+        margin: 20px;
+        }
+        .row2{
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+        }
+        
+        .col2 img{
+            flex-basis: 20%;
+            border: 3px solid aqua;
+            height: 60%;
+            width: 90%;
+            border-radius: 15px;
+
+        }
+        .col2 p{
+            text-align: center;
+            color: azure;
+            font-size: 20px;
+            padding: 25px;
+            font-family: 'Kanit', sans-serif;
+        }
+        .col2:hover img{
+            transition: 0.5s;
+            box-shadow: rgba(0, 225, 255, 0.35) 0px 54px 55px, rgba(0, 0, 0, 0.16) 0px -12px 30px, rgba(0, 0, 0, 0.16) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.19) 0px -3px 5px;
+            border: 3px solid rgb(11, 22, 172)
+        }
+        .afnan{
+            background-color: aqua;
+            display: flex;
+            padding: 40px;
+            justify-content: space-between;
+
+        }
+        footer{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            padding-right: 50px;
+
+            
+            font-size: 23px;
+            
+            
+            
+        
+        }
+        .item{
+            padding-left: 23px;
+            
+            font-size: 23px;
+            
+            
+
+    
+            
+        }
